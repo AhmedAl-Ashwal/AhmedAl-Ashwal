@@ -65,14 +65,14 @@ Full-stack developer building **inventory & ERP systems** with Laravel and **cro
 
 ## 💼 Experience
 
-**ERP Systems, Web & Mobile Applications Developer** · Agricultural & Fisheries Production Promotion Fund — Sana'a, Yemen
+**ERP Systems, Web & Mobile Applications Developer** · Agricultural & Fisheries Production Promotion Fund — Sana'a, Yemen<br>
 <sub>Aug 2024 – Present · joined as a volunteer web developer, hired full-time in Nov 2024</sub>
 
 - Develop and maintain the organization's Laravel-based inventory management system and custom ERP
 - Supervise and maintain the internal network; resolve technical issues organization-wide
 - Train staff in computer fundamentals and system usage
 
-**Software Development Trainee** · Social Fund for Development — Sana'a, Yemen
+**Software Development Trainee** · Social Fund for Development — Sana'a, Yemen<br>
 <sub>Jan 2024 – Jul 2024</sub>
 
 - Hands-on development with PHP (Laravel) and Dart (Flutter)
