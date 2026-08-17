@@ -8,7 +8,7 @@ Full-stack developer building **inventory & ERP systems** with Laravel and **cro
 
 <p>
   <a href="https://ahmedal-ashwal.github.io"><img src="https://img.shields.io/badge/Portfolio-ahmedal--ashwal.github.io-1f6feb?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/ahmed-alashwal"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="www.linkedin.com/in/ahmed-alashwal-b5605537a"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
   <a href="mailto:aalashwal14@gmail.com"><img src="https://img.shields.io/badge/Email-aalashwal14%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
